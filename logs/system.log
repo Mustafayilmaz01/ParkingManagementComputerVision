@@ -1,0 +1,374 @@
+2026-04-18 14:44:42,707 [INFO] ============================================================
+2026-04-18 14:44:42,707 [INFO]   OTOPARK YONETIM SISTEMI — v2.0
+2026-04-18 14:44:42,708 [INFO] ============================================================
+2026-04-18 14:44:42,708 [INFO] ✅ [parking_spots] Model mevcut: models/parking_spots.pt
+2026-04-18 14:44:42,708 [INFO] ✅ [plate_detection] Model mevcut: models/plate_detection.pt
+2026-04-18 14:44:42,709 [INFO] ✅ [plate_reading] Model mevcut: models/plate_reading.pt
+2026-04-18 14:44:44,751 [INFO] ✅ [parking_spots] Yüklendi: models/parking_spots.pt
+2026-04-18 14:44:44,753 [WARNING] ⚠️  testmodelim .pt bulunamadı.
+2026-04-18 14:44:44,754 [WARNING]    Roboflow export → datasets/testmodelim/weights/best.pt konumuna koyun.
+2026-04-18 14:44:44,791 [INFO] ✅ [plaka-tespit] Yüklendi: models/plate_detection.pt
+2026-04-18 14:44:44,831 [INFO] ✅ [plaka-okuma] Yüklendi: models/plate_reading.pt
+2026-04-18 14:44:44,831 [WARNING] testmodelim bulunamadi. Sadece parking_spots çalişacak.
+2026-04-18 14:44:44,831 [WARNING] → datasets/testmodelim/weights/best.pt konumuna koyun.
+2026-04-18 14:44:44,846 [INFO] 📁 55 görüntü işlenecek
+2026-04-18 14:44:44,846 [INFO] [1/55] datasets/testmodelim\test\images\IMG_5623_JPG.rf.0c49fc931a26fcffc90e893c9f8989a1.jpg
+2026-04-18 14:44:47,965 [INFO] 📷 IMG_5623_JPG.rf.0c49fc931a26fcffc90e893c9f8989a1  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:47,965 [INFO] [2/55] datasets/testmodelim\test\images\IMG_5641_JPG.rf.8a1bdc81caf82f3c3349976e62d3dc77.jpg
+2026-04-18 14:44:48,019 [INFO] 📷 IMG_5641_JPG.rf.8a1bdc81caf82f3c3349976e62d3dc77  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:48,019 [INFO] [3/55] datasets/testmodelim\test\images\IMG_5663_JPG.rf.bc4b3e287f02bb938d1c196f62db3456.jpg
+2026-04-18 14:44:48,056 [INFO] 📷 IMG_5663_JPG.rf.bc4b3e287f02bb938d1c196f62db3456  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,057 [INFO] [4/55] datasets/testmodelim\test\images\IMG_5664_JPG.rf.1b2ffd571cd7d944be2aa9ef1c329dd0.jpg
+2026-04-18 14:44:48,100 [INFO] 📷 IMG_5664_JPG.rf.1b2ffd571cd7d944be2aa9ef1c329dd0  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,100 [INFO] [5/55] datasets/testmodelim\test\images\IMG_5665_JPG.rf.17f0ec8102aae981948bc445ec15b8bc.jpg
+2026-04-18 14:44:48,137 [INFO] 📷 IMG_5665_JPG.rf.17f0ec8102aae981948bc445ec15b8bc  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,138 [INFO] [6/55] datasets/testmodelim\train\images\IMG_5614_JPG.rf.076062ffc435a60adfeb3fd524b418d9.jpg
+2026-04-18 14:44:48,265 [INFO] 📷 IMG_5614_JPG.rf.076062ffc435a60adfeb3fd524b418d9  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:48,265 [INFO] [7/55] datasets/testmodelim\train\images\IMG_5616_JPG.rf.d02640b1093af86a4ec3ccbacb07734c.jpg
+2026-04-18 14:44:48,333 [INFO] 📷 IMG_5616_JPG.rf.d02640b1093af86a4ec3ccbacb07734c  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,333 [INFO] [8/55] datasets/testmodelim\train\images\IMG_5617_JPG.rf.d2000eb40862532c344731b994469d93.jpg
+2026-04-18 14:44:48,393 [INFO] 📷 IMG_5617_JPG.rf.d2000eb40862532c344731b994469d93  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,393 [INFO] [9/55] datasets/testmodelim\train\images\IMG_5618_JPG.rf.59a7a7b714dbd76e9313232ded94f61f.jpg
+2026-04-18 14:44:48,454 [INFO] 📷 IMG_5618_JPG.rf.59a7a7b714dbd76e9313232ded94f61f  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:48,454 [INFO] [10/55] datasets/testmodelim\train\images\IMG_5619_JPG.rf.507c26ee93e195a47d08a52d10095c83.jpg
+2026-04-18 14:44:48,508 [INFO] 📷 IMG_5619_JPG.rf.507c26ee93e195a47d08a52d10095c83  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:48,508 [INFO] [11/55] datasets/testmodelim\train\images\IMG_5620_JPG.rf.c4021c72791d3f889b85e30b6e7c7a8c.jpg
+2026-04-18 14:44:48,569 [INFO] 📷 IMG_5620_JPG.rf.c4021c72791d3f889b85e30b6e7c7a8c  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:48,569 [INFO] [12/55] datasets/testmodelim\train\images\IMG_5621_JPG.rf.9263f14ebcb68e658ef21f0ea68828c2.jpg
+2026-04-18 14:44:48,629 [INFO] 📷 IMG_5621_JPG.rf.9263f14ebcb68e658ef21f0ea68828c2  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:44:48,629 [INFO] [13/55] datasets/testmodelim\train\images\IMG_5622_JPG.rf.a7bf63c02d78aaf92b098f7c5ec3fab2.jpg
+2026-04-18 14:44:48,686 [INFO] 📷 IMG_5622_JPG.rf.a7bf63c02d78aaf92b098f7c5ec3fab2  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:48,686 [INFO] [14/55] datasets/testmodelim\train\images\IMG_5625_JPG.rf.25529e8ffab60d29152fe769fcdc42e8.jpg
+2026-04-18 14:44:48,731 [INFO] 📷 IMG_5625_JPG.rf.25529e8ffab60d29152fe769fcdc42e8  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,731 [INFO] [15/55] datasets/testmodelim\train\images\IMG_5627_JPG.rf.3da11791df4d4ccb5fe39ff0cc3cacea.jpg
+2026-04-18 14:44:48,792 [INFO] 📷 IMG_5627_JPG.rf.3da11791df4d4ccb5fe39ff0cc3cacea  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:48,792 [INFO] [16/55] datasets/testmodelim\train\images\IMG_5628_JPG.rf.eab810b7092a3f06d024fef338bd2d21.jpg
+2026-04-18 14:44:48,838 [INFO] 📷 IMG_5628_JPG.rf.eab810b7092a3f06d024fef338bd2d21  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,838 [INFO] [17/55] datasets/testmodelim\train\images\IMG_5629_JPG.rf.773480ac121c82898e4eee2977e5fa4a.jpg
+2026-04-18 14:44:48,891 [INFO] 📷 IMG_5629_JPG.rf.773480ac121c82898e4eee2977e5fa4a  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:48,891 [INFO] [18/55] datasets/testmodelim\train\images\IMG_5630_JPG.rf.ffebb98636d319650aec6ec9c3bd1b65.jpg
+2026-04-18 14:44:48,927 [INFO] 📷 IMG_5630_JPG.rf.ffebb98636d319650aec6ec9c3bd1b65  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:44:48,927 [INFO] [19/55] datasets/testmodelim\train\images\IMG_5631_JPG.rf.04297086f744507ec39bc265183a0c7b.jpg
+2026-04-18 14:44:49,013 [INFO] 📷 IMG_5631_JPG.rf.04297086f744507ec39bc265183a0c7b  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,014 [INFO] [20/55] datasets/testmodelim\train\images\IMG_5632_JPG.rf.084c5a7f3dc58dd38f958202429228e6.jpg
+2026-04-18 14:44:49,066 [INFO] 📷 IMG_5632_JPG.rf.084c5a7f3dc58dd38f958202429228e6  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,066 [INFO] [21/55] datasets/testmodelim\train\images\IMG_5634_JPG.rf.ff805f065abb23da540ddd926f5e1201.jpg
+2026-04-18 14:44:49,118 [INFO] 📷 IMG_5634_JPG.rf.ff805f065abb23da540ddd926f5e1201  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:49,118 [INFO] [22/55] datasets/testmodelim\train\images\IMG_5635_JPG.rf.cd661215cb0412deeca976a6c127265f.jpg
+2026-04-18 14:44:49,197 [INFO] 📷 IMG_5635_JPG.rf.cd661215cb0412deeca976a6c127265f  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:49,197 [INFO] [23/55] datasets/testmodelim\train\images\IMG_5636_JPG.rf.b7b7f3ab466a3d6035eedb349ffd94f1.jpg
+2026-04-18 14:44:49,265 [INFO] 📷 IMG_5636_JPG.rf.b7b7f3ab466a3d6035eedb349ffd94f1  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:49,265 [INFO] [24/55] datasets/testmodelim\train\images\IMG_5639_JPG.rf.caca88882a1206af210786ff12e6a334.jpg
+2026-04-18 14:44:49,308 [INFO] 📷 IMG_5639_JPG.rf.caca88882a1206af210786ff12e6a334  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,308 [INFO] [25/55] datasets/testmodelim\train\images\IMG_5642_JPG.rf.a28f5f140b362490237d72686d647be3.jpg
+2026-04-18 14:44:49,387 [INFO] 📷 IMG_5642_JPG.rf.a28f5f140b362490237d72686d647be3  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:49,387 [INFO] [26/55] datasets/testmodelim\train\images\IMG_5643_JPG.rf.3f4477af5654d0bebd22866f143536dd.jpg
+2026-04-18 14:44:49,422 [INFO] 📷 IMG_5643_JPG.rf.3f4477af5654d0bebd22866f143536dd  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:44:49,423 [INFO] [27/55] datasets/testmodelim\train\images\IMG_5644_JPG.rf.a0d56ce12989f38841fecc6b124d3080.jpg
+2026-04-18 14:44:49,474 [INFO] 📷 IMG_5644_JPG.rf.a0d56ce12989f38841fecc6b124d3080  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,475 [INFO] [28/55] datasets/testmodelim\train\images\IMG_5645_JPG.rf.37c7d0933d44cfc464c0c054d8b82d7b.jpg
+2026-04-18 14:44:49,529 [INFO] 📷 IMG_5645_JPG.rf.37c7d0933d44cfc464c0c054d8b82d7b  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,529 [INFO] [29/55] datasets/testmodelim\train\images\IMG_5646_JPG.rf.a9a2730b7625cf923cb8ea4e6f9b46bb.jpg
+2026-04-18 14:44:49,591 [INFO] 📷 IMG_5646_JPG.rf.a9a2730b7625cf923cb8ea4e6f9b46bb  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,591 [INFO] [30/55] datasets/testmodelim\train\images\IMG_5647_JPG.rf.8bfba412366f00e991173a45385ae3bb.jpg
+2026-04-18 14:44:49,665 [INFO] 📷 IMG_5647_JPG.rf.8bfba412366f00e991173a45385ae3bb  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:49,666 [INFO] [31/55] datasets/testmodelim\train\images\IMG_5648_JPG.rf.ad73e7747ef6bed1f0c6e1545deb8e83.jpg
+2026-04-18 14:44:49,738 [INFO] 📷 IMG_5648_JPG.rf.ad73e7747ef6bed1f0c6e1545deb8e83  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:49,738 [INFO] [32/55] datasets/testmodelim\train\images\IMG_5650_JPG.rf.8b400ca64e10a085b3a15918517adab4.jpg
+2026-04-18 14:44:49,791 [INFO] 📷 IMG_5650_JPG.rf.8b400ca64e10a085b3a15918517adab4  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,792 [INFO] [33/55] datasets/testmodelim\train\images\IMG_5653_JPG.rf.55213954051ddb851ea3832eb9edfba2.jpg
+2026-04-18 14:44:49,864 [INFO] 📷 IMG_5653_JPG.rf.55213954051ddb851ea3832eb9edfba2  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:49,864 [INFO] [34/55] datasets/testmodelim\train\images\IMG_5655_JPG.rf.45c8912fbba0ff801993e482d20f8a2d.jpg
+2026-04-18 14:44:49,918 [INFO] 📷 IMG_5655_JPG.rf.45c8912fbba0ff801993e482d20f8a2d  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:49,919 [INFO] [35/55] datasets/testmodelim\train\images\IMG_5656_JPG.rf.de45a7976225a4ef92e5a18ff48fd410.jpg
+2026-04-18 14:44:49,986 [INFO] 📷 IMG_5656_JPG.rf.de45a7976225a4ef92e5a18ff48fd410  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:49,986 [INFO] [36/55] datasets/testmodelim\train\images\IMG_5657_JPG.rf.6a6c787fa5ada90bcb0a0d75e2230189.jpg
+2026-04-18 14:44:50,050 [INFO] 📷 IMG_5657_JPG.rf.6a6c787fa5ada90bcb0a0d75e2230189  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:50,051 [INFO] [37/55] datasets/testmodelim\train\images\IMG_5658_JPG.rf.fd6484941db07471faaaccda4f91af9e.jpg
+2026-04-18 14:44:50,126 [INFO] 📷 IMG_5658_JPG.rf.fd6484941db07471faaaccda4f91af9e  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:50,126 [INFO] [38/55] datasets/testmodelim\train\images\IMG_5659_JPG.rf.f8339c2f1e8691bfbab873544d4f8404.jpg
+2026-04-18 14:44:50,187 [INFO] 📷 IMG_5659_JPG.rf.f8339c2f1e8691bfbab873544d4f8404  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:50,187 [INFO] [39/55] datasets/testmodelim\train\images\IMG_5660_JPG.rf.cb6733c7d8d691d3abec924192589c66.jpg
+2026-04-18 14:44:50,260 [INFO] 📷 IMG_5660_JPG.rf.cb6733c7d8d691d3abec924192589c66  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:50,261 [INFO] [40/55] datasets/testmodelim\train\images\IMG_5662_JPG.rf.f62360162b0017e8fe149cc047b6ae88.jpg
+2026-04-18 14:44:50,320 [INFO] 📷 IMG_5662_JPG.rf.f62360162b0017e8fe149cc047b6ae88  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:50,320 [INFO] [41/55] datasets/testmodelim\train\images\IMG_5666_JPG.rf.609ff278b0c4f2fc863a0940a5aea36f.jpg
+2026-04-18 14:44:50,355 [INFO] 📷 IMG_5666_JPG.rf.609ff278b0c4f2fc863a0940a5aea36f  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:44:50,355 [INFO] [42/55] datasets/testmodelim\train\images\IMG_5667_JPG.rf.9721ca9f68f08259d65dddebc141b653.jpg
+2026-04-18 14:44:50,407 [INFO] 📷 IMG_5667_JPG.rf.9721ca9f68f08259d65dddebc141b653  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:50,407 [INFO] [43/55] datasets/testmodelim\train\images\IMG_5668_JPG.rf.ca76ed5eeebbf0aa13c36e5300f72d23.jpg
+2026-04-18 14:44:50,470 [INFO] 📷 IMG_5668_JPG.rf.ca76ed5eeebbf0aa13c36e5300f72d23  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:50,470 [INFO] [44/55] datasets/testmodelim\train\images\IMG_5669_JPG.rf.010d0351d4e34eb08ad54113a54adb38.jpg
+2026-04-18 14:44:50,516 [INFO] 📷 IMG_5669_JPG.rf.010d0351d4e34eb08ad54113a54adb38  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:50,516 [INFO] [45/55] datasets/testmodelim\valid\images\IMG_5613_JPG.rf.72641d564b5b81e98c732b63fc57a062.jpg
+2026-04-18 14:44:50,559 [INFO] 📷 IMG_5613_JPG.rf.72641d564b5b81e98c732b63fc57a062  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:44:50,560 [INFO] [46/55] datasets/testmodelim\valid\images\IMG_5615_JPG.rf.1bfb9e5254cd963c850f83a63d96aeb7.jpg
+2026-04-18 14:44:50,628 [INFO] 📷 IMG_5615_JPG.rf.1bfb9e5254cd963c850f83a63d96aeb7  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:50,628 [INFO] [47/55] datasets/testmodelim\valid\images\IMG_5624_JPG.rf.8fff13b1b017002f1aa9e70e08d7b0f9.jpg
+2026-04-18 14:44:50,686 [INFO] 📷 IMG_5624_JPG.rf.8fff13b1b017002f1aa9e70e08d7b0f9  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:50,686 [INFO] [48/55] datasets/testmodelim\valid\images\IMG_5626_JPG.rf.14d1cee76fbb9d5c5530eb2c963e3362.jpg
+2026-04-18 14:44:50,761 [INFO] 📷 IMG_5626_JPG.rf.14d1cee76fbb9d5c5530eb2c963e3362  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:50,762 [INFO] [49/55] datasets/testmodelim\valid\images\IMG_5633_JPG.rf.cf57e315c88fe6212a92df1cef36bce0.jpg
+2026-04-18 14:44:50,837 [INFO] 📷 IMG_5633_JPG.rf.cf57e315c88fe6212a92df1cef36bce0  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:50,837 [INFO] [50/55] datasets/testmodelim\valid\images\IMG_5637_JPG.rf.c14a1687b55b29efb1d7c90bcde7d866.jpg
+2026-04-18 14:44:50,904 [INFO] 📷 IMG_5637_JPG.rf.c14a1687b55b29efb1d7c90bcde7d866  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:50,905 [INFO] [51/55] datasets/testmodelim\valid\images\IMG_5640_JPG.rf.025e4e6e24c97ebf94e308dd503ad7a1.jpg
+2026-04-18 14:44:50,981 [INFO] 📷 IMG_5640_JPG.rf.025e4e6e24c97ebf94e308dd503ad7a1  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:50,982 [INFO] [52/55] datasets/testmodelim\valid\images\IMG_5649_JPG.rf.0a5ad651d8bb2943d8e4aab76e4b9a6b.jpg
+2026-04-18 14:44:51,057 [INFO] 📷 IMG_5649_JPG.rf.0a5ad651d8bb2943d8e4aab76e4b9a6b  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:51,057 [INFO] [53/55] datasets/testmodelim\valid\images\IMG_5651_JPG.rf.761e32d4a42525e93ea61c6269367de6.jpg
+2026-04-18 14:44:51,119 [INFO] 📷 IMG_5651_JPG.rf.761e32d4a42525e93ea61c6269367de6  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:44:51,119 [INFO] [54/55] datasets/testmodelim\valid\images\IMG_5652_JPG.rf.3773b51908a779fd7700b7632252bb99.jpg
+2026-04-18 14:44:51,165 [INFO] 📷 IMG_5652_JPG.rf.3773b51908a779fd7700b7632252bb99  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:44:51,166 [INFO] [55/55] datasets/testmodelim\valid\images\IMG_5661_JPG.rf.8c4c3c90fad4f00847e9fc96de42c0af.jpg
+2026-04-18 14:44:51,245 [INFO] 📷 IMG_5661_JPG.rf.8c4c3c90fad4f00847e9fc96de42c0af  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:44:51,249 [INFO] 📄 report.json → output/report.json
+2026-04-18 14:44:51,614 [INFO] 🌐 Dashboard: output/dashboard.html
+2026-04-18 14:50:09,289 [INFO] ============================================================
+2026-04-18 14:50:09,289 [INFO]   OTOPARK YONETIM SISTEMI — v2.0
+2026-04-18 14:50:09,289 [INFO] ============================================================
+2026-04-18 14:50:09,289 [INFO] ✅ [parking_spots] Model mevcut: models/parking_spots.pt
+2026-04-18 14:50:09,290 [INFO] ✅ [plate_detection] Model mevcut: models/plate_detection.pt
+2026-04-18 14:50:09,290 [INFO] ✅ [plate_reading] Model mevcut: models/plate_reading.pt
+2026-04-18 14:50:11,197 [INFO] ✅ [parking_spots] Yüklendi: models/parking_spots.pt
+2026-04-18 14:50:11,199 [WARNING] ⚠️  testmodelim .pt bulunamadı.
+2026-04-18 14:50:11,200 [WARNING]    Roboflow export → datasets/testmodelim/weights/best.pt konumuna koyun.
+2026-04-18 14:50:11,226 [INFO] ✅ [plaka-tespit] Yüklendi: models/plate_detection.pt
+2026-04-18 14:50:11,252 [INFO] ✅ [plaka-okuma] Yüklendi: models/plate_reading.pt
+2026-04-18 14:50:11,252 [WARNING] testmodelim bulunamadi. Sadece parking_spots çalişacak.
+2026-04-18 14:50:11,252 [WARNING] → datasets/testmodelim/weights/best.pt konumuna koyun.
+2026-04-18 14:50:11,266 [INFO] 📁 55 görüntü işlenecek
+2026-04-18 14:50:11,266 [INFO] [1/55] datasets/testmodelim\test\images\IMG_5623_JPG.rf.0c49fc931a26fcffc90e893c9f8989a1.jpg
+2026-04-18 14:50:13,379 [INFO] 📷 IMG_5623_JPG.rf.0c49fc931a26fcffc90e893c9f8989a1  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:13,379 [INFO] [2/55] datasets/testmodelim\test\images\IMG_5641_JPG.rf.8a1bdc81caf82f3c3349976e62d3dc77.jpg
+2026-04-18 14:50:13,433 [INFO] 📷 IMG_5641_JPG.rf.8a1bdc81caf82f3c3349976e62d3dc77  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:13,433 [INFO] [3/55] datasets/testmodelim\test\images\IMG_5663_JPG.rf.bc4b3e287f02bb938d1c196f62db3456.jpg
+2026-04-18 14:50:13,470 [INFO] 📷 IMG_5663_JPG.rf.bc4b3e287f02bb938d1c196f62db3456  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:13,470 [INFO] [4/55] datasets/testmodelim\test\images\IMG_5664_JPG.rf.1b2ffd571cd7d944be2aa9ef1c329dd0.jpg
+2026-04-18 14:50:13,511 [INFO] 📷 IMG_5664_JPG.rf.1b2ffd571cd7d944be2aa9ef1c329dd0  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:13,511 [INFO] [5/55] datasets/testmodelim\test\images\IMG_5665_JPG.rf.17f0ec8102aae981948bc445ec15b8bc.jpg
+2026-04-18 14:50:13,548 [INFO] 📷 IMG_5665_JPG.rf.17f0ec8102aae981948bc445ec15b8bc  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:13,548 [INFO] [6/55] datasets/testmodelim\train\images\IMG_5614_JPG.rf.076062ffc435a60adfeb3fd524b418d9.jpg
+2026-04-18 14:50:13,666 [INFO] 📷 IMG_5614_JPG.rf.076062ffc435a60adfeb3fd524b418d9  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:13,666 [INFO] [7/55] datasets/testmodelim\train\images\IMG_5616_JPG.rf.d02640b1093af86a4ec3ccbacb07734c.jpg
+2026-04-18 14:50:13,725 [INFO] 📷 IMG_5616_JPG.rf.d02640b1093af86a4ec3ccbacb07734c  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:13,726 [INFO] [8/55] datasets/testmodelim\train\images\IMG_5617_JPG.rf.d2000eb40862532c344731b994469d93.jpg
+2026-04-18 14:50:13,778 [INFO] 📷 IMG_5617_JPG.rf.d2000eb40862532c344731b994469d93  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:13,778 [INFO] [9/55] datasets/testmodelim\train\images\IMG_5618_JPG.rf.59a7a7b714dbd76e9313232ded94f61f.jpg
+2026-04-18 14:50:13,832 [INFO] 📷 IMG_5618_JPG.rf.59a7a7b714dbd76e9313232ded94f61f  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:13,832 [INFO] [10/55] datasets/testmodelim\train\images\IMG_5619_JPG.rf.507c26ee93e195a47d08a52d10095c83.jpg
+2026-04-18 14:50:13,877 [INFO] 📷 IMG_5619_JPG.rf.507c26ee93e195a47d08a52d10095c83  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:13,878 [INFO] [11/55] datasets/testmodelim\train\images\IMG_5620_JPG.rf.c4021c72791d3f889b85e30b6e7c7a8c.jpg
+2026-04-18 14:50:13,932 [INFO] 📷 IMG_5620_JPG.rf.c4021c72791d3f889b85e30b6e7c7a8c  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:13,932 [INFO] [12/55] datasets/testmodelim\train\images\IMG_5621_JPG.rf.9263f14ebcb68e658ef21f0ea68828c2.jpg
+2026-04-18 14:50:13,987 [INFO] 📷 IMG_5621_JPG.rf.9263f14ebcb68e658ef21f0ea68828c2  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:50:13,987 [INFO] [13/55] datasets/testmodelim\train\images\IMG_5622_JPG.rf.a7bf63c02d78aaf92b098f7c5ec3fab2.jpg
+2026-04-18 14:50:14,033 [INFO] 📷 IMG_5622_JPG.rf.a7bf63c02d78aaf92b098f7c5ec3fab2  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:14,034 [INFO] [14/55] datasets/testmodelim\train\images\IMG_5625_JPG.rf.25529e8ffab60d29152fe769fcdc42e8.jpg
+2026-04-18 14:50:14,073 [INFO] 📷 IMG_5625_JPG.rf.25529e8ffab60d29152fe769fcdc42e8  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,074 [INFO] [15/55] datasets/testmodelim\train\images\IMG_5627_JPG.rf.3da11791df4d4ccb5fe39ff0cc3cacea.jpg
+2026-04-18 14:50:14,128 [INFO] 📷 IMG_5627_JPG.rf.3da11791df4d4ccb5fe39ff0cc3cacea  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:14,128 [INFO] [16/55] datasets/testmodelim\train\images\IMG_5628_JPG.rf.eab810b7092a3f06d024fef338bd2d21.jpg
+2026-04-18 14:50:14,165 [INFO] 📷 IMG_5628_JPG.rf.eab810b7092a3f06d024fef338bd2d21  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,165 [INFO] [17/55] datasets/testmodelim\train\images\IMG_5629_JPG.rf.773480ac121c82898e4eee2977e5fa4a.jpg
+2026-04-18 14:50:14,211 [INFO] 📷 IMG_5629_JPG.rf.773480ac121c82898e4eee2977e5fa4a  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,211 [INFO] [18/55] datasets/testmodelim\train\images\IMG_5630_JPG.rf.ffebb98636d319650aec6ec9c3bd1b65.jpg
+2026-04-18 14:50:14,243 [INFO] 📷 IMG_5630_JPG.rf.ffebb98636d319650aec6ec9c3bd1b65  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:50:14,243 [INFO] [19/55] datasets/testmodelim\train\images\IMG_5631_JPG.rf.04297086f744507ec39bc265183a0c7b.jpg
+2026-04-18 14:50:14,337 [INFO] 📷 IMG_5631_JPG.rf.04297086f744507ec39bc265183a0c7b  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,337 [INFO] [20/55] datasets/testmodelim\train\images\IMG_5632_JPG.rf.084c5a7f3dc58dd38f958202429228e6.jpg
+2026-04-18 14:50:14,385 [INFO] 📷 IMG_5632_JPG.rf.084c5a7f3dc58dd38f958202429228e6  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,385 [INFO] [21/55] datasets/testmodelim\train\images\IMG_5634_JPG.rf.ff805f065abb23da540ddd926f5e1201.jpg
+2026-04-18 14:50:14,431 [INFO] 📷 IMG_5634_JPG.rf.ff805f065abb23da540ddd926f5e1201  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:14,431 [INFO] [22/55] datasets/testmodelim\train\images\IMG_5635_JPG.rf.cd661215cb0412deeca976a6c127265f.jpg
+2026-04-18 14:50:14,484 [INFO] 📷 IMG_5635_JPG.rf.cd661215cb0412deeca976a6c127265f  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:14,484 [INFO] [23/55] datasets/testmodelim\train\images\IMG_5636_JPG.rf.b7b7f3ab466a3d6035eedb349ffd94f1.jpg
+2026-04-18 14:50:14,529 [INFO] 📷 IMG_5636_JPG.rf.b7b7f3ab466a3d6035eedb349ffd94f1  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:14,530 [INFO] [24/55] datasets/testmodelim\train\images\IMG_5639_JPG.rf.caca88882a1206af210786ff12e6a334.jpg
+2026-04-18 14:50:14,566 [INFO] 📷 IMG_5639_JPG.rf.caca88882a1206af210786ff12e6a334  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,566 [INFO] [25/55] datasets/testmodelim\train\images\IMG_5642_JPG.rf.a28f5f140b362490237d72686d647be3.jpg
+2026-04-18 14:50:14,622 [INFO] 📷 IMG_5642_JPG.rf.a28f5f140b362490237d72686d647be3  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:14,622 [INFO] [26/55] datasets/testmodelim\train\images\IMG_5643_JPG.rf.3f4477af5654d0bebd22866f143536dd.jpg
+2026-04-18 14:50:14,651 [INFO] 📷 IMG_5643_JPG.rf.3f4477af5654d0bebd22866f143536dd  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:50:14,651 [INFO] [27/55] datasets/testmodelim\train\images\IMG_5644_JPG.rf.a0d56ce12989f38841fecc6b124d3080.jpg
+2026-04-18 14:50:14,688 [INFO] 📷 IMG_5644_JPG.rf.a0d56ce12989f38841fecc6b124d3080  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,688 [INFO] [28/55] datasets/testmodelim\train\images\IMG_5645_JPG.rf.37c7d0933d44cfc464c0c054d8b82d7b.jpg
+2026-04-18 14:50:14,735 [INFO] 📷 IMG_5645_JPG.rf.37c7d0933d44cfc464c0c054d8b82d7b  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,735 [INFO] [29/55] datasets/testmodelim\train\images\IMG_5646_JPG.rf.a9a2730b7625cf923cb8ea4e6f9b46bb.jpg
+2026-04-18 14:50:14,791 [INFO] 📷 IMG_5646_JPG.rf.a9a2730b7625cf923cb8ea4e6f9b46bb  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,791 [INFO] [30/55] datasets/testmodelim\train\images\IMG_5647_JPG.rf.8bfba412366f00e991173a45385ae3bb.jpg
+2026-04-18 14:50:14,859 [INFO] 📷 IMG_5647_JPG.rf.8bfba412366f00e991173a45385ae3bb  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:14,859 [INFO] [31/55] datasets/testmodelim\train\images\IMG_5648_JPG.rf.ad73e7747ef6bed1f0c6e1545deb8e83.jpg
+2026-04-18 14:50:14,918 [INFO] 📷 IMG_5648_JPG.rf.ad73e7747ef6bed1f0c6e1545deb8e83  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:14,918 [INFO] [32/55] datasets/testmodelim\train\images\IMG_5650_JPG.rf.8b400ca64e10a085b3a15918517adab4.jpg
+2026-04-18 14:50:14,965 [INFO] 📷 IMG_5650_JPG.rf.8b400ca64e10a085b3a15918517adab4  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:14,965 [INFO] [33/55] datasets/testmodelim\train\images\IMG_5653_JPG.rf.55213954051ddb851ea3832eb9edfba2.jpg
+2026-04-18 14:50:15,032 [INFO] 📷 IMG_5653_JPG.rf.55213954051ddb851ea3832eb9edfba2  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,032 [INFO] [34/55] datasets/testmodelim\train\images\IMG_5655_JPG.rf.45c8912fbba0ff801993e482d20f8a2d.jpg
+2026-04-18 14:50:15,070 [INFO] 📷 IMG_5655_JPG.rf.45c8912fbba0ff801993e482d20f8a2d  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:15,071 [INFO] [35/55] datasets/testmodelim\train\images\IMG_5656_JPG.rf.de45a7976225a4ef92e5a18ff48fd410.jpg
+2026-04-18 14:50:15,116 [INFO] 📷 IMG_5656_JPG.rf.de45a7976225a4ef92e5a18ff48fd410  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,116 [INFO] [36/55] datasets/testmodelim\train\images\IMG_5657_JPG.rf.6a6c787fa5ada90bcb0a0d75e2230189.jpg
+2026-04-18 14:50:15,161 [INFO] 📷 IMG_5657_JPG.rf.6a6c787fa5ada90bcb0a0d75e2230189  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,161 [INFO] [37/55] datasets/testmodelim\train\images\IMG_5658_JPG.rf.fd6484941db07471faaaccda4f91af9e.jpg
+2026-04-18 14:50:15,231 [INFO] 📷 IMG_5658_JPG.rf.fd6484941db07471faaaccda4f91af9e  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:15,231 [INFO] [38/55] datasets/testmodelim\train\images\IMG_5659_JPG.rf.f8339c2f1e8691bfbab873544d4f8404.jpg
+2026-04-18 14:50:15,286 [INFO] 📷 IMG_5659_JPG.rf.f8339c2f1e8691bfbab873544d4f8404  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,286 [INFO] [39/55] datasets/testmodelim\train\images\IMG_5660_JPG.rf.cb6733c7d8d691d3abec924192589c66.jpg
+2026-04-18 14:50:15,344 [INFO] 📷 IMG_5660_JPG.rf.cb6733c7d8d691d3abec924192589c66  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,344 [INFO] [40/55] datasets/testmodelim\train\images\IMG_5662_JPG.rf.f62360162b0017e8fe149cc047b6ae88.jpg
+2026-04-18 14:50:15,392 [INFO] 📷 IMG_5662_JPG.rf.f62360162b0017e8fe149cc047b6ae88  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:15,392 [INFO] [41/55] datasets/testmodelim\train\images\IMG_5666_JPG.rf.609ff278b0c4f2fc863a0940a5aea36f.jpg
+2026-04-18 14:50:15,427 [INFO] 📷 IMG_5666_JPG.rf.609ff278b0c4f2fc863a0940a5aea36f  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:50:15,427 [INFO] [42/55] datasets/testmodelim\train\images\IMG_5667_JPG.rf.9721ca9f68f08259d65dddebc141b653.jpg
+2026-04-18 14:50:15,463 [INFO] 📷 IMG_5667_JPG.rf.9721ca9f68f08259d65dddebc141b653  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:15,463 [INFO] [43/55] datasets/testmodelim\train\images\IMG_5668_JPG.rf.ca76ed5eeebbf0aa13c36e5300f72d23.jpg
+2026-04-18 14:50:15,521 [INFO] 📷 IMG_5668_JPG.rf.ca76ed5eeebbf0aa13c36e5300f72d23  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,522 [INFO] [44/55] datasets/testmodelim\train\images\IMG_5669_JPG.rf.010d0351d4e34eb08ad54113a54adb38.jpg
+2026-04-18 14:50:15,570 [INFO] 📷 IMG_5669_JPG.rf.010d0351d4e34eb08ad54113a54adb38  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:15,570 [INFO] [45/55] datasets/testmodelim\valid\images\IMG_5613_JPG.rf.72641d564b5b81e98c732b63fc57a062.jpg
+2026-04-18 14:50:15,614 [INFO] 📷 IMG_5613_JPG.rf.72641d564b5b81e98c732b63fc57a062  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:0
+2026-04-18 14:50:15,614 [INFO] [46/55] datasets/testmodelim\valid\images\IMG_5615_JPG.rf.1bfb9e5254cd963c850f83a63d96aeb7.jpg
+2026-04-18 14:50:15,672 [INFO] 📷 IMG_5615_JPG.rf.1bfb9e5254cd963c850f83a63d96aeb7  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,672 [INFO] [47/55] datasets/testmodelim\valid\images\IMG_5624_JPG.rf.8fff13b1b017002f1aa9e70e08d7b0f9.jpg
+2026-04-18 14:50:15,719 [INFO] 📷 IMG_5624_JPG.rf.8fff13b1b017002f1aa9e70e08d7b0f9  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:15,719 [INFO] [48/55] datasets/testmodelim\valid\images\IMG_5626_JPG.rf.14d1cee76fbb9d5c5530eb2c963e3362.jpg
+2026-04-18 14:50:15,787 [INFO] 📷 IMG_5626_JPG.rf.14d1cee76fbb9d5c5530eb2c963e3362  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:15,787 [INFO] [49/55] datasets/testmodelim\valid\images\IMG_5633_JPG.rf.cf57e315c88fe6212a92df1cef36bce0.jpg
+2026-04-18 14:50:15,858 [INFO] 📷 IMG_5633_JPG.rf.cf57e315c88fe6212a92df1cef36bce0  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:15,858 [INFO] [50/55] datasets/testmodelim\valid\images\IMG_5637_JPG.rf.c14a1687b55b29efb1d7c90bcde7d866.jpg
+2026-04-18 14:50:15,916 [INFO] 📷 IMG_5637_JPG.rf.c14a1687b55b29efb1d7c90bcde7d866  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:15,916 [INFO] [51/55] datasets/testmodelim\valid\images\IMG_5640_JPG.rf.025e4e6e24c97ebf94e308dd503ad7a1.jpg
+2026-04-18 14:50:15,969 [INFO] 📷 IMG_5640_JPG.rf.025e4e6e24c97ebf94e308dd503ad7a1  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:15,970 [INFO] [52/55] datasets/testmodelim\valid\images\IMG_5649_JPG.rf.0a5ad651d8bb2943d8e4aab76e4b9a6b.jpg
+2026-04-18 14:50:16,038 [INFO] 📷 IMG_5649_JPG.rf.0a5ad651d8bb2943d8e4aab76e4b9a6b  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:16,039 [INFO] [53/55] datasets/testmodelim\valid\images\IMG_5651_JPG.rf.761e32d4a42525e93ea61c6269367de6.jpg
+2026-04-18 14:50:16,098 [INFO] 📷 IMG_5651_JPG.rf.761e32d4a42525e93ea61c6269367de6  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:2
+2026-04-18 14:50:16,098 [INFO] [54/55] datasets/testmodelim\valid\images\IMG_5652_JPG.rf.3773b51908a779fd7700b7632252bb99.jpg
+2026-04-18 14:50:16,145 [INFO] 📷 IMG_5652_JPG.rf.3773b51908a779fd7700b7632252bb99  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:1
+2026-04-18 14:50:16,145 [INFO] [55/55] datasets/testmodelim\valid\images\IMG_5661_JPG.rf.8c4c3c90fad4f00847e9fc96de42c0af.jpg
+2026-04-18 14:50:16,214 [INFO] 📷 IMG_5661_JPG.rf.8c4c3c90fad4f00847e9fc96de42c0af  |  PS:0 dolu  TM:0 dolu  Uyum:%0  Plaka:3
+2026-04-18 14:50:16,217 [INFO] 📄 report.json → output/report.json
+2026-04-18 14:50:16,532 [INFO] 🌐 Dashboard: output/dashboard.html
+2026-04-18 14:57:55,179 [INFO] ============================================================
+2026-04-18 14:57:55,180 [INFO]   OTOPARK YONETIM SISTEMI — Analiz ve Boş/Dolu Ayrımı
+2026-04-18 14:57:55,180 [INFO] ============================================================
+2026-04-18 14:57:55,313 [INFO] ✅ [parking_spots] Yüklendi: models/parking_spots.pt
+2026-04-18 14:57:55,364 [INFO] ✅ [Araç Uzmanı] Yüklendi: yolov8n.pt
+2026-04-18 14:57:55,391 [INFO] ✅ [plaka-tespit] Yüklendi: models/plate_detection.pt
+2026-04-18 14:57:55,419 [INFO] ✅ [plaka-okuma] Yüklendi: models/plate_reading.pt
+2026-04-18 14:57:55,423 [INFO] 📁 56 görüntü işlenecek
+2026-04-18 14:57:55,423 [INFO] [1/56] input\IMG_5613.JPG
+2026-04-18 14:57:57,898 [INFO] 📷 IMG_5613  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:57:57,903 [INFO] [2/56] input\IMG_5614.JPG
+2026-04-18 14:57:58,275 [INFO] 📷 IMG_5614  |  Dolu:2  Boş:0  Plaka:3
+2026-04-18 14:57:58,280 [INFO] [3/56] input\IMG_5615.JPG
+2026-04-18 14:57:58,679 [INFO] 📷 IMG_5615  |  Dolu:3  Boş:0  Plaka:2
+2026-04-18 14:57:58,684 [INFO] [4/56] input\IMG_5616.JPG
+2026-04-18 14:57:59,163 [INFO] 📷 IMG_5616  |  Dolu:3  Boş:1  Plaka:5
+2026-04-18 14:57:59,169 [INFO] [5/56] input\IMG_5617.JPG
+2026-04-18 14:57:59,613 [INFO] 📷 IMG_5617  |  Dolu:3  Boş:0  Plaka:4
+2026-04-18 14:57:59,618 [INFO] [6/56] input\IMG_5618.JPG
+2026-04-18 14:58:00,056 [INFO] 📷 IMG_5618  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:00,062 [INFO] [7/56] input\IMG_5619.JPG
+2026-04-18 14:58:00,454 [INFO] 📷 IMG_5619  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:00,459 [INFO] [8/56] input\IMG_5620.JPG
+2026-04-18 14:58:00,809 [INFO] 📷 IMG_5620  |  Dolu:1  Boş:0  Plaka:3
+2026-04-18 14:58:00,814 [INFO] [9/56] input\IMG_5621.JPG
+2026-04-18 14:58:01,182 [INFO] 📷 IMG_5621  |  Dolu:1  Boş:0  Plaka:4
+2026-04-18 14:58:01,188 [INFO] [10/56] input\IMG_5622.JPG
+2026-04-18 14:58:01,530 [INFO] 📷 IMG_5622  |  Dolu:1  Boş:0  Plaka:2
+2026-04-18 14:58:01,536 [INFO] [11/56] input\IMG_5623.JPG
+2026-04-18 14:58:01,875 [INFO] 📷 IMG_5623  |  Dolu:2  Boş:0  Plaka:3
+2026-04-18 14:58:01,880 [INFO] [12/56] input\IMG_5624.JPG
+2026-04-18 14:58:02,202 [INFO] 📷 IMG_5624  |  Dolu:2  Boş:0  Plaka:1
+2026-04-18 14:58:02,209 [INFO] [13/56] input\IMG_5625.JPG
+2026-04-18 14:58:02,600 [INFO] 📷 IMG_5625  |  Dolu:2  Boş:0  Plaka:3
+2026-04-18 14:58:02,605 [INFO] [14/56] input\IMG_5626.JPG
+2026-04-18 14:58:02,985 [INFO] 📷 IMG_5626  |  Dolu:1  Boş:0  Plaka:3
+2026-04-18 14:58:02,991 [INFO] [15/56] input\IMG_5627.JPG
+2026-04-18 14:58:03,422 [INFO] 📷 IMG_5627  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:03,427 [INFO] [16/56] input\IMG_5628.JPG
+2026-04-18 14:58:03,812 [INFO] 📷 IMG_5628  |  Dolu:1  Boş:0  Plaka:1
+2026-04-18 14:58:03,817 [INFO] [17/56] input\IMG_5629.JPG
+2026-04-18 14:58:04,104 [INFO] 📷 IMG_5629  |  Dolu:0  Boş:0  Plaka:1
+2026-04-18 14:58:04,110 [INFO] [18/56] input\IMG_5630.JPG
+2026-04-18 14:58:04,422 [INFO] 📷 IMG_5630  |  Dolu:1  Boş:0  Plaka:1
+2026-04-18 14:58:04,427 [INFO] [19/56] input\IMG_5631.JPG
+2026-04-18 14:58:04,783 [INFO] 📷 IMG_5631  |  Dolu:1  Boş:0  Plaka:3
+2026-04-18 14:58:04,788 [INFO] [20/56] input\IMG_5632.JPG
+2026-04-18 14:58:05,171 [INFO] 📷 IMG_5632  |  Dolu:3  Boş:0  Plaka:2
+2026-04-18 14:58:05,177 [INFO] [21/56] input\IMG_5633.JPG
+2026-04-18 14:58:05,540 [INFO] 📷 IMG_5633  |  Dolu:2  Boş:0  Plaka:3
+2026-04-18 14:58:05,546 [INFO] [22/56] input\IMG_5634.JPG
+2026-04-18 14:58:05,958 [INFO] 📷 IMG_5634  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:05,964 [INFO] [23/56] input\IMG_5635.JPG
+2026-04-18 14:58:06,403 [INFO] 📷 IMG_5635  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:06,409 [INFO] [24/56] input\IMG_5636.JPG
+2026-04-18 14:58:06,757 [INFO] 📷 IMG_5636  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:06,762 [INFO] [25/56] input\IMG_5637.JPG
+2026-04-18 14:58:07,074 [INFO] 📷 IMG_5637  |  Dolu:1  Boş:0  Plaka:2
+2026-04-18 14:58:07,079 [INFO] [26/56] input\IMG_5639.JPG
+2026-04-18 14:58:07,362 [INFO] 📷 IMG_5639  |  Dolu:0  Boş:0  Plaka:1
+2026-04-18 14:58:07,367 [INFO] [27/56] input\IMG_5640.JPG
+2026-04-18 14:58:07,763 [INFO] 📷 IMG_5640  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:07,768 [INFO] [28/56] input\IMG_5641.JPG
+2026-04-18 14:58:08,157 [INFO] 📷 IMG_5641  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:08,163 [INFO] [29/56] input\IMG_5642.JPG
+2026-04-18 14:58:08,555 [INFO] 📷 IMG_5642  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:08,560 [INFO] [30/56] input\IMG_5643.JPG
+2026-04-18 14:58:08,942 [INFO] 📷 IMG_5643  |  Dolu:2  Boş:0  Plaka:0
+2026-04-18 14:58:08,948 [INFO] [31/56] input\IMG_5644.JPG
+2026-04-18 14:58:09,381 [INFO] 📷 IMG_5644  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:09,387 [INFO] [32/56] input\IMG_5645.JPG
+2026-04-18 14:58:09,712 [INFO] 📷 IMG_5645  |  Dolu:1  Boş:0  Plaka:3
+2026-04-18 14:58:09,718 [INFO] [33/56] input\IMG_5646.JPG
+2026-04-18 14:58:10,047 [INFO] 📷 IMG_5646  |  Dolu:1  Boş:0  Plaka:3
+2026-04-18 14:58:10,052 [INFO] [34/56] input\IMG_5647.JPG
+2026-04-18 14:58:10,452 [INFO] 📷 IMG_5647  |  Dolu:2  Boş:1  Plaka:3
+2026-04-18 14:58:10,457 [INFO] [35/56] input\IMG_5648.JPG
+2026-04-18 14:58:10,860 [INFO] 📷 IMG_5648  |  Dolu:3  Boş:0  Plaka:2
+2026-04-18 14:58:10,866 [INFO] [36/56] input\IMG_5649.JPG
+2026-04-18 14:58:11,229 [INFO] 📷 IMG_5649  |  Dolu:1  Boş:0  Plaka:3
+2026-04-18 14:58:11,235 [INFO] [37/56] input\IMG_5650.JPG
+2026-04-18 14:58:11,671 [INFO] 📷 IMG_5650  |  Dolu:2  Boş:0  Plaka:3
+2026-04-18 14:58:11,677 [INFO] [38/56] input\IMG_5651.JPG
+2026-04-18 14:58:12,088 [INFO] 📷 IMG_5651  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:12,094 [INFO] [39/56] input\IMG_5652.JPG
+2026-04-18 14:58:12,506 [INFO] 📷 IMG_5652  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:12,512 [INFO] [40/56] input\IMG_5653.JPG
+2026-04-18 14:58:12,892 [INFO] 📷 IMG_5653  |  Dolu:2  Boş:0  Plaka:3
+2026-04-18 14:58:12,897 [INFO] [41/56] input\IMG_5654.JPG
+2026-04-18 14:58:13,297 [INFO] 📷 IMG_5654  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:13,303 [INFO] [42/56] input\IMG_5655.JPG
+2026-04-18 14:58:13,726 [INFO] 📷 IMG_5655  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:13,732 [INFO] [43/56] input\IMG_5656.JPG
+2026-04-18 14:58:14,136 [INFO] 📷 IMG_5656  |  Dolu:1  Boş:0  Plaka:2
+2026-04-18 14:58:14,142 [INFO] [44/56] input\IMG_5657.JPG
+2026-04-18 14:58:14,478 [INFO] 📷 IMG_5657  |  Dolu:1  Boş:0  Plaka:2
+2026-04-18 14:58:14,483 [INFO] [45/56] input\IMG_5658.JPG
+2026-04-18 14:58:14,897 [INFO] 📷 IMG_5658  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:14,902 [INFO] [46/56] input\IMG_5659.JPG
+2026-04-18 14:58:15,267 [INFO] 📷 IMG_5659  |  Dolu:1  Boş:1  Plaka:2
+2026-04-18 14:58:15,273 [INFO] [47/56] input\IMG_5660.JPG
+2026-04-18 14:58:15,626 [INFO] 📷 IMG_5660  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:15,631 [INFO] [48/56] input\IMG_5661.JPG
+2026-04-18 14:58:16,026 [INFO] 📷 IMG_5661  |  Dolu:3  Boş:0  Plaka:3
+2026-04-18 14:58:16,031 [INFO] [49/56] input\IMG_5662.JPG
+2026-04-18 14:58:16,460 [INFO] 📷 IMG_5662  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:16,466 [INFO] [50/56] input\IMG_5663.JPG
+2026-04-18 14:58:16,804 [INFO] 📷 IMG_5663  |  Dolu:2  Boş:0  Plaka:1
+2026-04-18 14:58:16,809 [INFO] [51/56] input\IMG_5664.JPG
+2026-04-18 14:58:17,120 [INFO] 📷 IMG_5664  |  Dolu:1  Boş:0  Plaka:1
+2026-04-18 14:58:17,126 [INFO] [52/56] input\IMG_5665.JPG
+2026-04-18 14:58:17,538 [INFO] 📷 IMG_5665  |  Dolu:2  Boş:2  Plaka:1
+2026-04-18 14:58:17,543 [INFO] [53/56] input\IMG_5666.JPG
+2026-04-18 14:58:17,806 [INFO] 📷 IMG_5666  |  Dolu:0  Boş:0  Plaka:0
+2026-04-18 14:58:17,811 [INFO] [54/56] input\IMG_5667.JPG
+2026-04-18 14:58:18,164 [INFO] 📷 IMG_5667  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:18,170 [INFO] [55/56] input\IMG_5668.JPG
+2026-04-18 14:58:18,592 [INFO] 📷 IMG_5668  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:18,598 [INFO] [56/56] input\IMG_5669.JPG
+2026-04-18 14:58:18,946 [INFO] 📷 IMG_5669  |  Dolu:2  Boş:0  Plaka:2
+2026-04-18 14:58:18,954 [INFO] 📄 report.json → output/report.json
+2026-04-18 14:58:28,099 [INFO] 🌐 Dashboard: output/dashboard.html

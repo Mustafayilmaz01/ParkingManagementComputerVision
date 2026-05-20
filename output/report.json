@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-04-18T15:23:11.704185",
+  "summary": {
+    "total_images": 1,
+    "total_occupied": 7,
+    "total_empty": 0,
+    "total_plates": 2
+  },
+  "images": [
+    {
+      "file": "input\\xy.png",
+      "output_image": "output/images/xy_analyzed.jpg",
+      "stats": {
+        "total": 7,
+        "occupied": 7,
+        "empty": 0
+      },
+      "plates": [
+        {
+          "bbox": [
+            685,
+            1354,
+            783,
+            1377
+          ],
+          "plate": "L2GYV",
+          "confidence": 0.739
+        },
+        {
+          "bbox": [
+            2016,
+            1355,
+            2120,
+            1380
+          ],
+          "plate": "6BLNM",
+          "confidence": 0.689
+        }
+      ]
+    }
+  ]
+}

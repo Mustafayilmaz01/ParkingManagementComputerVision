@@ -1,0 +1,432 @@
+{
+  "stats": {
+    "total_spots": 15,
+    "occupied": 5,
+    "empty": 10,
+    "occupancy_rate": 33.33333333333333,
+    "timestamp": "2026-04-15T00:19:55.993844"
+  },
+  "spots": [
+    {
+      "spot_id": 0,
+      "polygon": [
+        [
+          60,
+          120
+        ],
+        [
+          200,
+          120
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          60,
+          200
+        ]
+      ],
+      "is_occupied": true,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": "2026-04-15T00:19:55.992159",
+      "last_updated": "2026-04-15T00:19:55.992150",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "spot_id": 1,
+      "polygon": [
+        [
+          220,
+          120
+        ],
+        [
+          360,
+          120
+        ],
+        [
+          360,
+          200
+        ],
+        [
+          220,
+          200
+        ]
+      ],
+      "is_occupied": true,
+      "plate_text": "07GHI654",
+      "plate_confidence": 0.88,
+      "entry_time": "2026-04-15T00:19:55.992402",
+      "last_updated": "2026-04-15T00:19:55.992400",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "spot_id": 2,
+      "polygon": [
+        [
+          380,
+          120
+        ],
+        [
+          520,
+          120
+        ],
+        [
+          520,
+          200
+        ],
+        [
+          380,
+          200
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 0,
+      "col": 2
+    },
+    {
+      "spot_id": 3,
+      "polygon": [
+        [
+          540,
+          120
+        ],
+        [
+          680,
+          120
+        ],
+        [
+          680,
+          200
+        ],
+        [
+          540,
+          200
+        ]
+      ],
+      "is_occupied": true,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": "2026-04-15T00:19:55.992617",
+      "last_updated": "2026-04-15T00:19:55.992615",
+      "row": 0,
+      "col": 3
+    },
+    {
+      "spot_id": 4,
+      "polygon": [
+        [
+          700,
+          120
+        ],
+        [
+          840,
+          120
+        ],
+        [
+          840,
+          200
+        ],
+        [
+          700,
+          200
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 0,
+      "col": 4
+    },
+    {
+      "spot_id": 5,
+      "polygon": [
+        [
+          60,
+          225
+        ],
+        [
+          200,
+          225
+        ],
+        [
+          200,
+          305
+        ],
+        [
+          60,
+          305
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 1,
+      "col": 0
+    },
+    {
+      "spot_id": 6,
+      "polygon": [
+        [
+          220,
+          225
+        ],
+        [
+          360,
+          225
+        ],
+        [
+          360,
+          305
+        ],
+        [
+          220,
+          305
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 1,
+      "col": 1
+    },
+    {
+      "spot_id": 7,
+      "polygon": [
+        [
+          380,
+          225
+        ],
+        [
+          520,
+          225
+        ],
+        [
+          520,
+          305
+        ],
+        [
+          380,
+          305
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 1,
+      "col": 2
+    },
+    {
+      "spot_id": 8,
+      "polygon": [
+        [
+          540,
+          225
+        ],
+        [
+          680,
+          225
+        ],
+        [
+          680,
+          305
+        ],
+        [
+          540,
+          305
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 1,
+      "col": 3
+    },
+    {
+      "spot_id": 9,
+      "polygon": [
+        [
+          700,
+          225
+        ],
+        [
+          840,
+          225
+        ],
+        [
+          840,
+          305
+        ],
+        [
+          700,
+          305
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 1,
+      "col": 4
+    },
+    {
+      "spot_id": 10,
+      "polygon": [
+        [
+          60,
+          330
+        ],
+        [
+          200,
+          330
+        ],
+        [
+          200,
+          410
+        ],
+        [
+          60,
+          410
+        ]
+      ],
+      "is_occupied": true,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": "2026-04-15T00:19:55.993354",
+      "last_updated": "2026-04-15T00:19:55.993351",
+      "row": 2,
+      "col": 0
+    },
+    {
+      "spot_id": 11,
+      "polygon": [
+        [
+          220,
+          330
+        ],
+        [
+          360,
+          330
+        ],
+        [
+          360,
+          410
+        ],
+        [
+          220,
+          410
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 2,
+      "col": 1
+    },
+    {
+      "spot_id": 12,
+      "polygon": [
+        [
+          380,
+          330
+        ],
+        [
+          520,
+          330
+        ],
+        [
+          520,
+          410
+        ],
+        [
+          380,
+          410
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 2,
+      "col": 2
+    },
+    {
+      "spot_id": 13,
+      "polygon": [
+        [
+          540,
+          330
+        ],
+        [
+          680,
+          330
+        ],
+        [
+          680,
+          410
+        ],
+        [
+          540,
+          410
+        ]
+      ],
+      "is_occupied": true,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": "2026-04-15T00:19:55.993669",
+      "last_updated": "2026-04-15T00:19:55.993667",
+      "row": 2,
+      "col": 3
+    },
+    {
+      "spot_id": 14,
+      "polygon": [
+        [
+          700,
+          330
+        ],
+        [
+          840,
+          330
+        ],
+        [
+          840,
+          410
+        ],
+        [
+          700,
+          410
+        ]
+      ],
+      "is_occupied": false,
+      "plate_text": "",
+      "plate_confidence": 0.0,
+      "entry_time": null,
+      "last_updated": null,
+      "row": 2,
+      "col": 4
+    }
+  ],
+  "generated_at": "2026-04-15T00:19:56.010996"
+}

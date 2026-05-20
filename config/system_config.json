@@ -1,0 +1,12 @@
+{
+  "plate_detection_model": "models/plate_detection.pt",
+  "plate_reading_model": "models/plate_reading.pt",
+  "spot_model": null,
+  "spots_config": "config/parking_spots.json",
+  "plate_conf": 0.5,
+  "spot_conf": 0.45,
+  "frame_skip": 3,
+  "enable_plate_recognition": true,
+  "save_video": false,
+  "output_video": "output/result.mp4"
+}

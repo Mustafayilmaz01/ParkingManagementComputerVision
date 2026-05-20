@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['empty', 'occupied']
+
+roboflow:
+  workspace: mustafa-yilmaz-rfhx3
+  project: toplama
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mustafa-yilmaz-rfhx3/toplama/dataset/3
